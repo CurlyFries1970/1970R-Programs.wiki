@@ -3,7 +3,10 @@
 2. Download the latest version of the program.
     - Go to [GetZip](https://kinolien.github.io/gitzip/)
     - Don't worry about the "Access Token" message, it doesn't apply for this project
-    - Paste the Match Folder Link in the top right box: https://github.com/CurlyFries1970/1970R-Programs/tree/main/CurlyFries-Match
+    - Paste the Match Folder Link in the top right box: 
+      ```
+      https://github.com/CurlyFries1970/1970R-Programs/tree/main/CurlyFries-Match
+      ```
     - Press the download button 
       > ![Download](https://github.com/CurlyFries1970/1970R-Programs/assets/157545225/0f203a97-2cd2-423b-8196-f3f0d2e503c7)
 
